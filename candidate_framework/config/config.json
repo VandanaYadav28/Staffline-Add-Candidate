@@ -1,0 +1,14 @@
+{
+    "host":  "https://staffline.compunnel.com/Account/Login",
+    "browser_name":  "chrome",
+    "run_headless":  "n",
+    "credentials":  {
+                        "username":  "your_username",
+                        "password":  "your_password"
+                    },
+    "resumes":  {
+                    "existing_resume_path":  "c:\\Users\\13407\\Downloads\\7298609.pdf",
+                    "new_resume_path":  "C:\\\\Users\\\\13407\\\\Downloads\\\\4406_3995522_NathanielTaylor_1119202552128.pdf"
+                },
+    "wait_timeout":  60
+}

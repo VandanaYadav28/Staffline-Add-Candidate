@@ -1,0 +1,71 @@
+===============================================
+QUICK START: Jenkins Setup for Daily Automation
+===============================================
+
+WHAT YOU NEED:
+1. Jenkins installed on Windows
+2. Python 3.13.9 (already installed)
+3. Your script: Add new candidate.py (already created)
+
+QUICK SETUP (5 MINUTES):
+-------------------------
+
+STEP 1: Install Jenkins
+- Download: https://www.jenkins.io/download/
+- Run installer
+- Access: http://localhost:8080
+
+STEP 2: Create Job
+- New Item → Enter name: "Add-New-Candidate-QA"
+- Select: Pipeline
+- Click OK
+
+STEP 3: Configure Pipeline
+- In Pipeline section:
+  Definition: "Pipeline script"
+- Copy entire content from: C:\Users\13407\Jenkinsfile
+- Paste into Script box
+- Save
+
+STEP 4: Test Run
+- Click "Build Now"
+- Check "Console Output"
+- Verify all stages pass
+
+SCHEDULE:
+---------
+Runs automatically Monday-Friday at 9:00 AM IST
+
+CRON EXPRESSION: 30 3 * * 1-5
+(9 AM IST = 3:30 AM UTC)
+
+VIEW REPORTS:
+-------------
+After each run:
+- Click build number
+- Go to "Artifacts"
+- Download HTML/JSON reports and screenshots
+
+MANUAL RUN:
+-----------
+To run anytime:
+- Go to job page
+- Click "Build Now"
+
+PAUSE SCHEDULED RUNS:
+---------------------
+- Job Configuration
+- Remove/comment out cron trigger
+- Save
+
+FILES CREATED:
+--------------
+1. Jenkinsfile - Pipeline configuration
+2. jenkins-setup-instructions.md - Detailed guide
+3. jenkins-quick-start.txt - This file
+
+NEXT:
+-----
+See "jenkins-setup-instructions.md" for complete details
+
+===============================================
